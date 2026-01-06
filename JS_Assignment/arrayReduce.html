@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="total"></p>
+
+<script>
+let cart = [500,1000,1500];
+let sum = cart.reduce((a,b)=>a+b,0);
+document.getElementById("total").innerText = "Total = " + sum;
+</script>
+
+</body>
+</html>

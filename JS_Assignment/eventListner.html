@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form id="f">
+<input type="text" id="name">
+<button>Submit</button>
+</form>
+
+<p id="err"></p>
+
+<script>
+document.getElementById("f").addEventListener("submit",function(e){
+  e.preventDefault();
+  if(document.getElementById("name").value==""){
+    document.getElementById("err").innerText="Input Required";
+  }
+});
+</script>
+
+</body>
+</html>

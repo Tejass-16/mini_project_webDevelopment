@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="run()">Run</button>
+<p id="out"></p>
+
+<script>
+function run(){
+  document.getElementById("out").innerHTML = "Start<br>";
+
+  setTimeout(function(){
+    document.getElementById("out").innerHTML += "Async Task<br>";
+  },0);
+
+  document.getElementById("out").innerHTML += "End";
+}
+</script>
+
+</body>
+</html>

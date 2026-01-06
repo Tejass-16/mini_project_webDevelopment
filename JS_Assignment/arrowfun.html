@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="res"></p>
+
+<script>
+function gst(price){
+  return price*0.18;
+}
+
+const gstArrow = p => p*0.18;
+
+document.getElementById("res").innerText =
+gst(100) + " , " + gstArrow(100);
+</script>
+
+</body>
+</html>

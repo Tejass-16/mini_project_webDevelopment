@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="store()">Store User</button>
+<p id="msg"></p>
+
+<script>
+function store(){
+  let user = {username:"admin", role:"manager"};
+  let json = JSON.stringify(user);
+  document.getElementById("msg").innerText = json;
+}
+</script>
+
+</body>
+</html>

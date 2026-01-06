@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="list"></p>
+
+<script>
+let users = ["Tejas","Amit","Ravi"];
+let text = "";
+
+users.forEach(function(u){
+  text += "Welcome " + u + "<br>";
+});
+
+document.getElementById("list").innerHTML = text;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="price"></p>
+
+<script>
+let prices = [1000,2000,3000];
+let discount = prices.map(p => p - p*0.1);
+
+document.getElementById("price").innerText = discount;
+</script>
+
+</body>
+</html>

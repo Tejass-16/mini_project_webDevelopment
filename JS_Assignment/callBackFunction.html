@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="msg"></p>
+
+<script>
+function login(user, callback){
+  if(user=="admin"){
+    callback();
+  }
+}
+
+login("admin", function(){
+  document.getElementById("msg").innerText = "Login Successful";
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="out"></p>
+
+<script>
+let products = [
+ {name:"Laptop", inStock:true},
+ {name:"Mobile", inStock:false}
+];
+
+let available = products.filter(p => p.inStock);
+document.getElementById("out").innerText = available[0].name;
+</script>
+
+</body>
+</html>
